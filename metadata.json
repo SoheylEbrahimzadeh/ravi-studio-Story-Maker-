@@ -1,0 +1,6 @@
+{
+  "name": "استودیو راوی — استودیو لوکس استوری برند شخصی",
+  "description": "استودیو تولید استوری‌های تصویری، انیمیشنی و ویدیوهای روایت‌شده با صدای شخصی برای مشاور تحول دیجیتال و هوش مصنوعی.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
